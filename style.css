@@ -1,0 +1,29 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-right: 40px;
+    padding-left: 40px;
+}
+ul {
+    display: block;
+}
+table{
+    width: 80%;
+    background-color: white;
+}
+th {
+    background-color: darkred;
+    color: white;
+}
+th, td{
+    border: 1px solid black;
+    padding: 12px;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    color: darkred;
+    margin-top: 3px;
+    margin-bottom: 3px;
+    font-weight: 900;
+}
